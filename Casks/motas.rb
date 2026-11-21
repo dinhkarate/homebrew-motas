@@ -1,6 +1,6 @@
 cask "motas" do
-  version "0.2.0"
-  sha256 "6e2a77afb06b0ba311187a1e498547e220dae140d2a3e9ea8c7df8ec3b8576d7"
+  version "0.4.0"
+  sha256 "a45f268abbd025922ae2c91fe19368582db67b2ae3cd8be20c66c68a48c151fd"
 
   url "https://github.com/dinhkarate/Motas/releases/download/v#{version}/Motas-#{version}.zip"
   name "Motas"
