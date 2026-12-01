@@ -1,16 +1,17 @@
 cask "motas" do
-  version "0.4.0"
-  sha256 "a45f268abbd025922ae2c91fe19368582db67b2ae3cd8be20c66c68a48c151fd"
+  version "0.4.1"
+  sha256 "dac16b74436699f642032cac11dd3817334e5b832306b755ae342f2b1bf629a6"
 
   url "https://github.com/dinhkarate/Motas/releases/download/v#{version}/Motas-#{version}.zip"
   name "Motas"
-  desc "Menu bar AI quota monitor for CLIProxyAPI and 9Router proxies"
+  desc "Menu bar AI quota monitor for CLIProxyAPI, 9Router and Orca accounts"
   homepage "https://github.com/dinhkarate/Motas"
 
   depends_on arch: :arm64
   depends_on macos: :sonoma
 
   app "Motas.app"
+  binary "#{appdir}/Motas.app/Contents/MacOS/Motas", target: "motas"
 
   zap trash: [
     "~/Library/Application Support/Motas",
